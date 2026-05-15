@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Order Page</title>
+
+    <style>
+        #fr {
+            background-color: beige;
+            padding: 10px;
+        }
+
+        #table {
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url("baby.jpg");
+            background-size: cover;
+        }
+
+        #img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+<table border="1" id="table">
+    <tr>
+        <td>
+            <img src="images/g2.jpg" id="img">
+        </td>
+
+        <td>
+            <form id="fr">
+                
+                Vendeur:
+                <input type="text" name="vendeur"><br><br>
+
+                Prix:
+                <input type="number" name="prix"><br><br>
+
+                Réf:
+                <input type="text" name="reference"><br><br>
+
+                Color:<br>
+                <input type="checkbox" name="color" value="brown"> brown
+                <input type="checkbox" name="color" value="pink"> pink
+                <input type="checkbox" name="color" value="green"> green
+                <input type="checkbox" name="color" value="red"> red
+                <br><br>
+
+                Quantity:
+                <select name="quantity">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+
+                <br><br>
+
+                <input type="submit" value="Commande">
+
+            </form>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

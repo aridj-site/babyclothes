@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Order Page</title>
+
+    <style>
+        #fr{
+            background-color: beige;
+            padding: 20px;
+        }
+
+        #table{
+            margin:auto;
+        }
+
+        body {
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            height: 100vh;
+            background-image: url("baby.html.jpg");
+            background-size: cover;
+        }
+
+        #img{
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+<table border="1" id="table">
+<tr>
+
+    <td>
+        <img src="images/g2.jpg" id="img">
+    </td>
+
+    <td>
+        <form id="fr">
+
+            <label>Vendeur:</label>
+            <input type="text" name="vendeur" value="Ali Shop">
+            <br><br>
+
+            <label>Prix:</label>
+            <input type="number" name="prix" value="1200">
+            <br><br>
+
+            <label>Réf:</label>
+            <input type="text" name="reference" value="REF-001">
+            <br><br>
+
+            <label>Color:</label><br>
+
+            <input type="checkbox" name="color" value="brown"> Brown
+            <input type="checkbox" name="color" value="pink"> Pink
+            <input type="checkbox" name="color" value="green"> Green
+            <input type="checkbox" name="color" value="red"> Red
+
+            <br><br>
+
+            <label>Quantity:</label>
+            <select name="quantity">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+
+            <br><br>
+
+            <input type="submit" value="Commander">
+
+        </form>
+    </td>
+
+</tr>
+</table>
+
+<button onclick="alert('Hi')">Click</button>
+
+</body>
+</html>

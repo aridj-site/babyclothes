@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Create Account</title>
+
+    <style>
+
+        body{
+
+            margin:0;
+            padding:0;
+
+            font-family:Arial;
+
+            background:linear-gradient(to right,#ffd6e7,#d6f0ff);
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            height:100vh;
+        }
+
+        .register-box{
+
+            width:320px;
+
+            background:white;
+
+            padding:25px;
+
+            border-radius:20px;
+
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+
+            text-align:center;
+        }
+
+        h2{
+
+            color:#ff69b4;
+        }
+
+        .baby-img{
+
+            width:90px;
+            height:90px;
+
+            border-radius:50%;
+
+            object-fit:cover;
+
+            margin-bottom:15px;
+        }
+
+        input,select{
+
+            width:90%;
+
+            padding:10px;
+
+            margin:7px 0;
+
+            border:1px solid #ccc;
+
+            border-radius:10px;
+
+            font-size:14px;
+        }
+
+        .gender{
+
+            margin-top:10px;
+        }
+
+        .btn{
+
+            padding:10px 18px;
+
+            border:none;
+
+            border-radius:10px;
+
+            cursor:pointer;
+
+            font-size:14px;
+
+            margin-top:12px;
+        }
+
+        .cancel{
+
+            background:#ccc;
+        }
+
+        .cancel:hover{
+
+            background:#999;
+            color:white;
+        }
+
+        .register{
+
+            background:#ff69b4;
+
+            color:white;
+        }
+
+        .register:hover{
+
+            background:#ff1493;
+        }
+
+        a{
+
+            text-decoration:none;
+
+            color:#ff69b4;
+
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="register-box">
+
+    <h2>Create Account 👶</h2>
+
+    <img src="images/login.jpg"
+         class="baby-img">
+
+    <form>
+
+        <input type="text"
+               placeholder="First Name">
+
+        <input type="text"
+               placeholder="Last Name">
+
+        <input type="number"
+               placeholder="Age">
+
+        <select>
+
+            <option>Select Wilaya</option>
+
+            <option>Alger</option>
+            <option>Tipaza</option>
+            <option>Oran</option>
+
+        </select>
+
+        <input type="tel"
+               placeholder="Phone Number">
+
+        <input type="email"
+               placeholder="Email">
+
+        <input type="text"
+               placeholder="Address">
+
+        <input type="password"
+               placeholder="Password">
+
+        <input type="password"
+               placeholder="Confirm Password">
+
+        <div class="gender">
+
+            Gender :
+
+            <input type="radio" name="g"> Female
+
+            <input type="radio" name="g"> Male
+
+        </div>
+
+        <button type="reset"
+                class="btn cancel">
+
+            Cancel
+
+        </button>
+
+        <button type="submit"
+                class="btn register">
+
+            Register
+
+        </button>
+
+        <br><br>
+
+        <a href="login.html">
+            Back To Login
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
